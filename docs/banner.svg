@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 5235 Planner Electronics Repair">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b45309"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1030" cy="60" r="120" fill="#ffffff" opacity="0.16"/>
+  <circle cx="1120" cy="250" r="90" fill="#000000" opacity="0.14"/>
+  <text x="70" y="125" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">ARA 5235</text>
+  <text x="74" y="185" font-family="Arial, sans-serif" font-size="36" fill="#ffffff">Planner · Electronics Repair</text>
+  <text x="74" y="235" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.9">Crystal core · local-first · EN / PT / ES</text>
+</svg>
